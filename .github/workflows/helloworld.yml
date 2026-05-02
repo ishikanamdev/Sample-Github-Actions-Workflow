@@ -1,0 +1,14 @@
+name: "Hello world"
+on:
+    push:
+        branches:
+            - master
+            - production
+            jobs:
+                hello-world:
+                build:
+                    runs-on:"Print Hello world"
+                    steps:
+                        -name: "print hello world"
+                        -run: echo"hello world"
+
